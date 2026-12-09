@@ -778,6 +778,7 @@ def test_pointwise_become_partial_where_vmobject_is_self():
     )
     np.testing.assert_allclose(sq.points, expected_points)
 
+
 def _bulging_curve(axis):
     """Cubic from the origin whose handles push the curve out along ``axis``."""
     end = np.ones(3) - axis
